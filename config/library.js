@@ -4,7 +4,7 @@ const path = require("path");
 // 大図書館
 // ========================================
 
-const LIBRARY_PATH = "/storage/emulated/0/大図書館";
+const LIBRARY_PATH = "/storage/0123-4567/大図書館";
 
 // ========================================
 // フォルダ
@@ -67,10 +67,9 @@ const GINEIDEN_PATH = path.join(
 // ========================================
 
 const DOCUMENT_DB = path.join(
-  __dirname,
-  "../library/document/document.db"
+  LIBRARY_PATH,
+  "document.db"
 );
-
 // ========================================
 // Export
 // ========================================
